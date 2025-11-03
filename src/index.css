@@ -1,0 +1,12 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  background: linear-gradient(lch(30% 107.21 307.21 / 0.7));
+  height: 100vh;
+  width: 100wh;
+  
+}
